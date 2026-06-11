@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Recurse \"e:\\\\MyPaper\")",
+      "Bash(Select-Object FullName, Length, LastWriteTime)",
+      "Bash(Format-Table -AutoSize)",
+      "PowerShell(Copy-Item e:\\\\MyPaper\\\\build\\\\main.pdf e:\\\\MyPaper\\\\build\\\\mypaper.pdf -Force)",
+      "Read(//c/Users/caiwenjie/.claude/projects/e--MyPaper/**)",
+      "PowerShell(Copy-Item e:\\\\MyPaper\\\\main.pdf e:\\\\MyPaper\\\\build\\\\mypaper.pdf -Force && Write-Host \"Done. Pages: $\\(\\(& pdftotext e:\\\\MyPaper\\\\main.pdf - 2>$null | Select-String 'page'\\).Count\\)\")",
+      "PowerShell(Copy-Item e:\\\\MyPaper\\\\main.pdf e:\\\\MyPaper\\\\build\\\\mypaper.pdf -Force)",
+      "PowerShell(Get-ChildItem e:\\\\MyPaper -Recurse | Where-Object { !$_.PSIsContainer } | Select-Object FullName | Sort-Object FullName)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\caiwenjie\\.claude\\projects\\e--MyPaper"
+    ]
+  }
+}

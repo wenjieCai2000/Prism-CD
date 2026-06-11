@@ -1,0 +1,19 @@
+# LaTeX temporary files
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.pdf
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Build directory
+build/
+
+# Editor files
+.DS_Store
+.vscode/settings.json
+*.swp
+*.swo
