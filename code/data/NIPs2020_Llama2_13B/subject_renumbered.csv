@@ -1,0 +1,389 @@
+SubjectId,Name,ParentId,Level
+0,Maths,,0
+1,Number,0,1
+2,BIDMAS,98,3
+3,Upper and Lower Bounds,96,3
+4,Calculator Use,1,2
+5,Decimals,1,2
+6,"Factors, Multiples and Primes",1,2
+7,"Fractions, Decimals and Percentage Equivalence",1,2
+8,Fractions,1,2
+9,"Indices, Powers and Roots",1,2
+10,Basic Money,232,3
+11,Negative Numbers,1,2
+12,Percentages,1,2
+13,Proportion,1,2
+14,Ratio,1,2
+15,Standard Form,9,3
+16,Surds,1,2
+17,Algebra,0,1
+18,Expanding Single Brackets,102,3
+19,Expanding Double Brackets,102,3
+20,Factorising into a Single Bracket,103,3
+21,Factorising into a Double Bracket,103,3
+22,Straight Line Graphs,17,2
+23,Quadratic Graphs,17,2
+24,Graphs of Trigonometric Functions,107,3
+25,Cubics and Reciprocals,107,3
+26,Real Life Graphs,107,3
+27,Inequalities,17,2
+28,Rearranging Formula and Equations,105,3
+29,Sequences,17,2
+30,Writing and Simplifying Expressions,17,2
+31,Simultaneous Equations,104,3
+32,Linear Equations,104,3
+33,Quadratic Equations,104,3
+34,Solving Other Powers of x,104,3
+35,Substitution into Formula,105,3
+36,Transformation of Functions,17,2
+37,Trial and Improvement and Iterative Methods,104,3
+38,Writing Expressions,30,3
+39,Geometry and Measure,0,1
+40,3D Pythagoras,214,3
+41,"Types, Naming and Estimating",42,3
+42,Angles,39,2
+43,Area of Simple Shapes,123,3
+44,Bearings,42,3
+45,Circles,39,2
+46,Circle Theorems,42,3
+47,Compound Measures,39,2
+48,Congruency in Triangles,215,3
+49,Co-ordinates,17,2
+50,"Construction, Loci and Scale Drawing",39,2
+51,Properties of Polygons,119,3
+52,Nets,121,3
+53,Perimeter,123,3
+54,Plans and Elevations,121,3
+55,Properties of Quadrilaterals,119,3
+56,2D Pythagoras,214,3
+57,Length Scale Factors in Similar Shapes,215,3
+58,Symmetry,39,2
+59,Reflection,221,3
+60,Rotation,221,3
+61,Enlargement,221,3
+62,Translation and Vectors,221,3
+63,Combined Transformations,221,3
+64,Basic Trigonometry,39,2
+65,Units of Measurement,39,2
+66,Basic Vectors,39,2
+67,Volume and Surface Area,39,2
+68,Data and Statistics,0,1
+69,"Averages (mean, median, mode) from a List of Data",238,3
+70,Averages and Range from Grouped Data,238,3
+71,Box Plots,242,3
+72,Cumulative Frequency Diagram,242,3
+73,Block Graphs and Bar Charts,242,3
+74,Histogram,242,3
+75,Pictogram,242,3
+76,Pie Chart,242,3
+77,Experimental Probability and Relative Frequency,245,3
+78,Probability of Single Events,245,3
+79,Tree Diagrams with Dependent Events,245,3
+80,Data Collection,68,2
+81,Sampling and Bias,238,3
+82,Scatter Diagram,242,3
+83,Stem and Leaf Diagram,242,3
+84,Time Series and Line Graphs,242,3
+85,Two Way Tables,242,3
+86,Advanced Pure,0,1
+87,Factor Theorem,97,3
+88,Differentiation,86,2
+89,Exponentials and Logarithms,86,2
+90,Integration,86,2
+91,Matrices,86,2
+92,Modulus Function,99,3
+93,Sequences and Series,86,2
+94,Advanced Trigonometry,86,2
+95,Advanced Vectors,86,2
+96,Rounding and Estimating,1,2
+97,Advanced Algebra,86,2
+98,Basic Arithmetic,1,2
+99,Functions,86,2
+100,Advanced Mechanics,0,1
+101,Advanced Statistics,0,1
+102,Expanding Brackets,17,2
+103,Factorising,17,2
+104,Solving Equations,17,2
+105,Formula,17,2
+106,Writing Formula,105,3
+107,Other Graphs,17,2
+108,Equation of a Circle,107,3
+109,Graphs of Exponentials and Other Powers of x,107,3
+110,Transformations of functions in the form y =,36,3
+111,Transformations of functions in the form f(x),36,3
+112,Inequalities on Number Lines,27,3
+113,Solving Linear Inequalities,27,3
+114,Graphing Linear Inequalities (Shading Regions),27,3
+115,Solving Quadratic Inequalities,27,3
+116,Linear Sequences (nth term),29,3
+117,Quadratic Sequences,29,3
+118,Other Sequences,29,3
+119,2D Names and Properties of Shapes,39,2
+120,Properties of Triangles,119,3
+121,3D Shapes,39,2
+122,Names and Properties of 3D Shapes,121,3
+123,Perimeter and Area,39,2
+124,Compound Area,123,3
+125,Measuring Angles,42,3
+126,"Basic Angle Facts (straight line, opposite, around a point, etc)",42,3
+127,Angle Facts with Parallel Lines,42,3
+128,Angles in Polygons,42,3
+129,Parts of a Circle,45,3
+130,Circumference,45,3
+131,Area of a Circle,45,3
+132,Sectors of a Circle,45,3
+133,Surface Area of Prisms,67,3
+134,Volume of Prisms,67,3
+135,Construct Angle,50,3
+136,Construct Triangle,50,3
+137,Construct Angle and Line Bisectors,50,3
+138,Loci Scenarios,50,3
+139,Length Units,65,3
+140,Area Units,65,3
+141,Volume and Capacity Units,65,3
+142,Weight Units,65,3
+143,Temperature units,65,3
+144,Counting,98,3
+145,Place Value,98,3
+146,Mental Addition and Subtraction,98,3
+147,Mental Multiplication and Division,98,3
+148,Written Addition,98,3
+149,Written Subtraction,98,3
+150,Written Multiplication,98,3
+151,Written Division,98,3
+152,Time,65,3
+153,Ordering Negative Numbers,11,3
+154,Adding and Subtracting Negative Numbers,11,3
+155,Multiplying and Dividing Negative Numbers,11,3
+156,"Rounding to the Nearest Whole (10, 100, etc)",96,3
+157,Rounding to Decimal Places,96,3
+158,Rounding to Significant Figures,96,3
+159,Estimation,96,3
+160,Basic Calculator Use,4,3
+161,Advanced Calculator Use,4,3
+162,Factors and Highest Common Factor,6,3
+163,Multiples and Lowest Common Multiple,6,3
+164,Prime Numbers and Prime Factors,6,3
+165,Ordering Decimals,5,3
+166,Adding and Subtracting with Decimals,5,3
+167,Multiplying and Dividing with Decimals,5,3
+168,Fractions of an Amount,8,3
+169,Equivalent Fractions,8,3
+170,Simplifying Fractions,8,3
+171,Ordering Fractions,8,3
+172,Converting Mixed Number and Improper Fractions,8,3
+173,Adding and Subtracting Fractions,8,3
+174,Multiplying Fractions,8,3
+175,Dividing Fractions,8,3
+176,Percentages of an Amount,12,3
+177,Percentage Increase and Decrease,12,3
+178,Reverse Percentages (Original Amount),12,3
+179,Repeated Percentages and Compound Interest,12,3
+180,Converting between Fractions and Decimals,7,3
+181,Converting between Fractions and Percentages,7,3
+182,Converting between Decimals and Percentages,7,3
+183,Simplifying and Equivalent Ratios,14,3
+184,Sharing in a Ratio,14,3
+185,Find Missing Quantities,14,3
+186,Direct Proportion,13,3
+187,Indirect (Inverse) Proportion,13,3
+188,"Squares, Cubes, etc",9,3
+189,"Square Roots, Cube Roots, etc",9,3
+190,Laws of Indices,9,3
+191,Simplifying Surds,16,3
+192,Operations with Surds,16,3
+193,Rationalising the Denominator,16,3
+194,Simplifying Expressions by Collecting Like Terms,30,3
+195,Multiplying Terms,30,3
+196,Dividing Terms,30,3
+197,Difference of Two Squares,103,3
+198,Algebraic Fractions,17,2
+199,Completing the Square,103,3
+200,Plotting Lines from Tables of Values,22,3
+201,Horizontal and Vertical Lines,22,3
+202,Finding the Equation of a Line,22,3
+203,Finding the Gradient and Intercept of a Line from the Equation,22,3
+204,Gradient as change in y over change in x,22,3
+205,Parallel Lines,22,3
+206,Perpendicular Lines,22,3
+207,Graphical Solution of Simultaneous Equations,22,3
+208,Plotting Quadratics from Tables of Values,23,3
+209,Sketching from Factorised Form,23,3
+210,Sketching from Completing the Square Form,23,3
+211,Graphical Solution of Quadratic Equations,23,3
+212,"Speed, Distance, Time",47,3
+213,Density,47,3
+214,Pythagoras,39,2
+215,Similarity and Congruency,39,2
+216,"Length, Area and Volume Scale Factors",215,3
+217,Congruency in Other Shapes,215,3
+218,Line Symmetry,58,3
+219,Rotational Symmetry,58,3
+220,3D Plane Symmetry,58,3
+221,Transformations,39,2
+222,Right-angled Triangles (SOHCAHTOA),64,3
+223,Non Right-angled Triangles (Sine and Cosine Rules),64,3
+224,Area of Non Right-angled Triangles,64,3
+225,Exact Values of Trigonometric Ratios,64,3
+226,Add and Subtract Vectors,66,3
+227,Vector Geometry,66,3
+228,Kinematics,100,2
+229,Advanced Measures of Variation,101,2
+230,Permutations and Combinations,101,2
+231,Regression,101,2
+232,Money,1,2
+233,Currency Conversions,232,3
+234,Writing Ratios,14,3
+235,Expanding Triple Brackets and more,102,3
+236,Tally Charts,80,3
+237,Types of Data and Questionnaires,80,3
+238,Data Processing,68,2
+239,Range and Interquartile Range from a List of Data,238,3
+240,Averages and Range from Frequency Table,238,3
+241,Interpreting and Comparing Data using Averages and Range,238,3
+242,Data Representation,68,2
+243,Frequency Diagram and Frequency Polygon,242,3
+244,Venn Diagrams,242,3
+245,Probability,68,2
+246,Combined Events,245,3
+247,Tree Diagrams with Independent Events,245,3
+248,Using the Probability Addition Formula,245,3
+249,Using the Conditional Probability Formula,245,3
+250,Probability with Venn Diagrams,245,3
+251,Algebraic Division,97,3
+252,Remainder Theorem,97,3
+253,Arithmetic Sequences,93,3
+254,Recurrence Relations,93,3
+255,Sigma Notation,93,3
+256,Summing Series,93,3
+257,Basic dy/dx,88,3
+258,Differentiation from First Principals,88,3
+259,Finding the Gradient,88,3
+260,Finding Maximums and Minimums,88,3
+261,Increasing and Decreasing Functions,88,3
+262,Equations of Tangents,88,3
+263,Equations of Normals,88,3
+264,Second Order Derivative,88,3
+265,Basic Indefinite Integration,90,3
+266,Naming Co-ordinates in 2D,49,3
+267,Naming Co-ordinates in 3D,49,3
+268,Midpoint Between Two Co-ordinates,49,3
+269,Gradient Between Two Co-ordinates,49,3
+270,Distance Between Two Co-ordinates,49,3
+271,Radians,86,2
+272,Converting Between Degrees and Radians,271,3
+273,Solving Basic Trigonometric Equations,94,3
+274,Basic Trigonometric Identities,94,3
+275,Reciprocal Trigonometric Identities,94,3
+276,Laws of Logarithms,89,3
+277,Solving Equations with Exps and Logs,89,3
+278,Graphs of Exp and Log Functions,89,3
+279,Function Notation,99,3
+280,Domain and Range,99,3
+281,Inverse Functions,99,3
+282,Composite Functions,99,3
+283,Angles in Triangles,42,3
+284,Addition and Subtraction of Vectors,95,3
+285,Position Vectors and Geometrical Applications,95,3
+286,Addition and Subtraction of Matrices,91,3
+287,Multiplication of Matrices,91,3
+288,Transformations of Matrices,91,3
+289,Roots of Polynomials,86,2
+290,Cubic Equations,289,3
+291,"Co-ordinate Geometry Problems (tangents, normals)",88,3
+292,Standard Deviation and Variance from Discrete Data,229,3
+293,Factorial Notation,230,3
+294,Regression Equation,231,3
+295,Velocity-Time Graphs,228,3
+296,Displacement-Time Graphs,228,3
+297,Function Machines,104,3
+298,Relating Quadratic Graphs to the Discriminant,23,3
+299,Missing Lengths,123,3
+300,Co-ordinate Geometry with Straight Lines,22,3
+301,Isometric Drawings,121,3
+302,Physics,370,1
+303,Forces and Motion,302,2
+304,Speed and Distance-Time graphs,303,3
+305,Best Value,14,3
+306,Solving Trigonometric Equations,104,3
+307,Simplifying Algebraic Fractions,198,3
+308,Adding and Subtracting Algebraic Fractions,198,3
+309,Multiplying and Dividing Algebraic Fractions,198,3
+310,Solving Equations with Algebraic Fractions,198,3
+311,Algebraic Proof,30,3
+312,Recurring Decimals to Fractions,7,3
+313,Maths-Others,0,1
+314,Number-Others,1,2
+315,Calculator Use-Others,4,3
+316,Decimals-Others,5,3
+317,"Factors, Multiples and Primes-Others",6,3
+318,"Fractions, Decimals and Percentage Equivalence-Others",7,3
+319,Fractions-Others,8,3
+320,"Indices, Powers and Roots-Others",9,3
+321,Negative Numbers-Others,11,3
+322,Percentages-Others,12,3
+323,Proportion-Others,13,3
+324,Ratio-Others,14,3
+325,Surds-Others,16,3
+326,Algebra-Others,17,2
+327,Straight Line Graphs-Others,22,3
+328,Quadratic Graphs-Others,23,3
+329,Inequalities-Others,27,3
+330,Sequences-Others,29,3
+331,Writing and Simplifying Expressions-Others,30,3
+332,Transformation of Functions-Others,36,3
+333,Geometry and Measure-Others,39,2
+334,Angles-Others,42,3
+335,Circles-Others,45,3
+336,Compound Measures-Others,47,3
+337,Co-ordinates-Others,49,3
+338,"Construction, Loci and Scale Drawing-Others",50,3
+339,Symmetry-Others,58,3
+340,Basic Trigonometry-Others,64,3
+341,Units of Measurement-Others,65,3
+342,Basic Vectors-Others,66,3
+343,Volume and Surface Area-Others,67,3
+344,Data and Statistics-Others,68,2
+345,Data Collection-Others,80,3
+346,Advanced Pure-Others,86,2
+347,Advanced Vectors-Others,95,3
+348,Rounding and Estimating-Others,96,3
+349,Advanced Algebra-Others,97,3
+350,Basic Arithmetic-Others,98,3
+351,Functions-Others,99,3
+352,Advanced Statistics-Others,101,2
+353,Expanding Brackets-Others,102,3
+354,Factorising-Others,103,3
+355,Solving Equations-Others,104,3
+356,Formula-Others,105,3
+357,Other Graphs-Others,107,3
+358,2D Names and Properties of Shapes-Others,119,3
+359,3D Shapes-Others,121,3
+360,Perimeter and Area-Others,123,3
+361,Algebraic Fractions-Others,198,3
+362,Pythagoras-Others,214,3
+363,Similarity and Congruency-Others,215,3
+364,Transformations-Others,221,3
+365,Money-Others,232,3
+366,Data Processing-Others,238,3
+367,Data Representation-Others,242,3
+368,Probability-Others,245,3
+369,Systematic Listing Strategies,98,3
+370,Science,,0
+371,Scale Drawing and Maps,14,3
+372,Surface Area of Non-Prisms,67,3
+373,Volume of Non-Prisms,67,3
+374,Frequency Trees,242,3
+375,3D Trigonometry,64,3
+376,Limiting Values of Sequences,93,3
+377,Roman Numerals,98,3
+378,Pressure,47,3
+379,Combining Operations,98,3
+380,Frequency tables,80,3
+381,Mixed operation Negative Numbers,11,3
+382,Types of number,1,2
+383,Mixed operation Fractions,8,3
+384,Drawing Axes,22,3
+385,Reading Scales,65,3
+386,Sorting Shapes,119,3
+387,Labelling Shapes,119,3
