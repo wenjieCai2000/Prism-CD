@@ -16,24 +16,24 @@ import torch
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'models'))
 
-from modelV2 import NCD_con, NCD_gen, DINA
+from model_KCD import NCD_con, NCD_gen, DINA
 from model_NCD import NCD
-from model_NCD_edu_sem import NCD_edu_sem as EduNCD_sem
-from model_NCD_sem_new import NCD_sem
+from model_NCD_prism_cd import NCD_prism_cd
+from model_NCD_legacy import NCD_sem
 from model_ACD import ACD, ACD_sem
 from model_KAN2CD import KAN2CD, KAN2CDE_QKAN, KAN2CDE_FastKAN
-from model_KaNCD_edu import KaNCD
-from model_KaNCD_edu_sem import KaNCD_edu_sem as EduKaNCD_sem
+from model_KaNCD import KaNCD
+from model_KaNCD_prism_cd import KaNCD_prism_cd
 from model_IRT import IRT
 from model_MIRT import MIRT
 from model_DINA import DINA as EduDINA
-from model_KaNCD_sem_new import KaNCD_sem
+from model_KaNCD_legacy import KaNCD_sem
 from model_ORCDF import ORCDF
-from model_ORCDF_sem import ORCDF_SEM
+from model_ORCDF_prism_cd import ORCDF_prism_cd
 from model_DMC import DMC_STRICT
-from model_DMC_sem import DMC_SEM_STABLE
-from model_IRT_sem import IRT_sem
-from model_MIRT_sem import MIRT_sem
+from model_DMC_prism_cd import DMC_prism_cd
+from model_IRT_prism_cd import IRT_prism_cd
+from model_MIRT_prism_cd import MIRT_prism_cd
 
 from utils import *
 
@@ -148,7 +148,8 @@ if __name__ == "__main__":
     argparser.add_argument("--dina-ste", default=False, type=str2bool, help="use STE variant for EduCDM GDDINA")
     argparser.add_argument("-g", "--gpu", type=str, default="cuda")
     argparser.add_argument("-i", "--index", default=0, type=int)
-    argparser.add_argument("-mn", "--model-name", default="mirt", type=str)
+    argparser.add_argument("-mn", "--model-name", default="mirt", type=str,
+                           help="Backbone name (e.g. kancd) or PriSM-CD variant (e.g. kancd_prism_cd).")
     argparser.add_argument("-ds", "--dataset", default="NIPs2020", choices=["SHNUV3", "NIPs2020", "XES3G5M"], type=str)
     argparser.add_argument("--student-sem-file", default="student_semantics.jsonl", type=str)
     argparser.add_argument("--question-sem-file", default="question_semantics.jsonl", type=str)
@@ -397,16 +398,27 @@ if __name__ == "__main__":
     args = argparser.parse_args()
     set_seed(args.seed)
 
-    model_arch = args.model_name
+    model_aliases = {
+        "ncd": "def",
+        "dmc": "dmc_strict",
+        "ncd_edu_sem": "ncd_prism_cd",
+        "ncdm_edu_sem": "ncd_prism_cd",
+        "kancd_edu_sem": "kancd_prism_cd",
+        "irt_sem": "irt_prism_cd",
+        "mirt_sem": "mirt_prism_cd",
+        "orcdf_sem": "orcdf_prism_cd",
+        "dmc_sem_stable": "dmc_prism_cd",
+    }
+    model_arch = model_aliases.get(args.model_name, args.model_name)
 
     if model_arch == "irt":
         model_name = "IRT"
     elif model_arch == "mirt":
         model_name = "MIRT"
-    elif model_arch in ["ncd_edu_sem", "ncdm_edu_sem"]:
-        model_name = "NCDM-EduCDM-SEM"
-    elif model_arch == "kancd_edu_sem":
-        model_name = "KaNCD-EduCDM-SEM"
+    elif model_arch in ["ncd_prism_cd", "ncd_prism_cd"]:
+        model_name = "NCD-PriSM-CD"
+    elif model_arch == "kancd_prism_cd":
+        model_name = "KaNCD-PriSM-CD"
     elif model_arch in ["gddina", "dina_educdm"]:
         model_name = "GDDINA"
     elif model_arch == "dina":
@@ -427,19 +439,22 @@ if __name__ == "__main__":
         model_name = "KaNCD-SEM-NEW"
     elif model_arch == "orcdf":
         model_name = "ORCDF"
-    elif model_arch == "orcdf_sem":
-        model_name = "ORCDF-SEM"
+    elif model_arch == "orcdf_prism_cd":
+        model_name = "ORCDF-PriSM-CD"
     elif model_arch == "dmc_strict":
         model_name = "DMC-CDM"
-    elif model_arch == "dmc_sem_stable":
-        model_name = "DMC-SEM"
-    elif model_arch == "irt_sem":
-        model_name = "IRT-SEM"
-    elif model_arch == "mirt_sem":
-        model_name = "MIRT-SEM"
+    elif model_arch == "dmc_prism_cd":
+        model_name = "DMC-PriSM-CD"
+    elif model_arch == "irt_prism_cd":
+        model_name = "IRT-PriSM-CD"
+    elif model_arch == "mirt_prism_cd":
+        model_name = "MIRT-PriSM-CD"
 
     else:
         model_name = model_arch + "-NCD"
+
+    if model_arch.endswith("_prism_cd"):
+        model_name = model_arch.removesuffix("_prism_cd").upper() + "-PriSM-CD"
 
     dataset_name = args.dataset
     batch_size = args.batch_size
@@ -585,15 +600,15 @@ if __name__ == "__main__":
 
     semantic_model_archs = [
         "sem",
-        "ncd_edu_sem",
-        "ncdm_edu_sem",
-        "irt_sem",
-        "mirt_sem",
+        "ncd_prism_cd",
+        "ncd_prism_cd",
+        "irt_prism_cd",
+        "mirt_prism_cd",
         "acd_sem",
         "kancd_sem",
-        "kancd_edu_sem",
-        "orcdf_sem",
-        "dmc_sem_stable",
+        "kancd_prism_cd",
+        "orcdf_prism_cd",
+        "dmc_prism_cd",
     ]
 
     canonical_kc_list = None
@@ -791,8 +806,8 @@ if __name__ == "__main__":
     if model_arch == "def":
         cdm = NCD(knowledge_n, item_n, user_n, log_name, best_model)
 
-    elif model_arch in ["ncd_edu_sem", "ncdm_edu_sem"]:
-        cdm = EduNCD_sem(
+    elif model_arch in ["ncd_prism_cd", "ncd_prism_cd"]:
+        cdm = NCD_prism_cd(
             knowledge_n=knowledge_n,
             exer_n=item_n,
             student_n=user_n,
@@ -927,8 +942,8 @@ if __name__ == "__main__":
             value_range=args.irt_value_range,
             a_range=args.irt_a_range
         )
-    elif model_arch == "irt_sem":
-        cdm = IRT_sem(
+    elif model_arch == "irt_prism_cd":
+        cdm = IRT_prism_cd(
             knowledge_n=knowledge_n,
             exer_n=item_n,
             student_n=user_n,
@@ -1064,10 +1079,10 @@ if __name__ == "__main__":
             latent_dim=args.mirt_dim if args.mirt_dim is not None else knowledge_n,
             a_range=args.mirt_a_range
         )
-    elif model_arch == "mirt_sem":
+    elif model_arch == "mirt_prism_cd":
         latent_dim = args.mirt_dim if args.mirt_dim is not None else knowledge_n
 
-        cdm = MIRT_sem(
+        cdm = MIRT_prism_cd(
             knowledge_n=knowledge_n,
             latent_dim=latent_dim,
             exer_n=item_n,
@@ -1428,8 +1443,8 @@ if __name__ == "__main__":
             dim=knowledge_n
         )
 
-    elif model_arch == "kancd_edu_sem":
-        cdm = EduKaNCD_sem(
+    elif model_arch == "kancd_prism_cd":
+        cdm = KaNCD_prism_cd(
             knowledge_n=knowledge_n,
             exer_n=item_n,
             student_n=user_n,
@@ -1691,8 +1706,8 @@ if __name__ == "__main__":
             ssl_weight=1e-2
         )
 
-    elif model_arch == "orcdf_sem":
-        cdm = ORCDF_SEM(
+    elif model_arch == "orcdf_prism_cd":
+        cdm = ORCDF_prism_cd(
             knowledge_n=knowledge_n,
             exer_n=item_n,
             student_n=user_n,
@@ -1821,8 +1836,8 @@ if __name__ == "__main__":
             dim=knowledge_n
         )
 
-    elif model_arch == "dmc_sem_stable":
-        cdm = DMC_SEM_STABLE(
+    elif model_arch == "dmc_prism_cd":
+        cdm = DMC_prism_cd(
             knowledge_n=knowledge_n,
             exer_n=item_n,
             student_n=user_n,

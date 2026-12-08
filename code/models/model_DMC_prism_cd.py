@@ -119,10 +119,10 @@ class PairGapEncoder(nn.Module):
 
 
 # =========================
-# DMC-SEM full framework
+# DMC-PriSM-CD full framework
 # =========================
 
-class DMCNet_sem_stable(nn.Module):
+class DMCPrismCDNet(nn.Module):
     def __init__(
         self,
         knowledge_n,
@@ -926,7 +926,7 @@ class DMCNet_sem_stable(nn.Module):
         return pred, aux_total, node_loss, pair_loss, diag
 
 
-class DMC_SEM_STABLE(CDM):
+class DMC_prism_cd(CDM):
     def __init__(
         self,
         knowledge_n,
@@ -958,7 +958,7 @@ class DMC_SEM_STABLE(CDM):
         student_traits = np.zeros((student_n, 1), dtype=np.float32) if student_traits is None else student_traits
         student_steps = np.zeros((student_n, 4), dtype=np.float32) if student_steps is None else student_steps
         item_steps = np.zeros((exer_n, 4), dtype=np.float32) if item_steps is None else item_steps
-        self.net = DMCNet_sem_stable(
+        self.net = DMCPrismCDNet(
             knowledge_n=knowledge_n,
             exer_n=exer_n,
             student_n=student_n,
@@ -1116,11 +1116,11 @@ class DMC_SEM_STABLE(CDM):
         if dirpath:
             os.makedirs(dirpath, exist_ok=True)
         torch.save(self.net.state_dict(), filepath)
-        print(f"[INFO] DMC-SEM model saved to {filepath}")
+        print(f"[INFO] DMC-PriSM-CD model saved to {filepath}")
 
     def load(self, filepath):
         self.net.load_state_dict(torch.load(filepath, map_location="cpu"))
-        print(f"[INFO] DMC-SEM model loaded from {filepath}")
+        print(f"[INFO] DMC-PriSM-CD model loaded from {filepath}")
 
     def get_embeddings(self):
         return self.net.student_emb

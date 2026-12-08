@@ -521,7 +521,7 @@ def _prob_to_logit(x):
     return torch.logit(torch.clamp(x, 1e-4, 1.0 - 1e-4))
 
 
-class ORCDFSemNet(nn.Module):
+class ORCDFPrismCDNet(nn.Module):
     def __init__(
         self,
         knowledge_n,
@@ -1441,7 +1441,7 @@ class ORCDFSemNet(nn.Module):
         self.inter_func.monotonicity()
 
 
-class ORCDF_SEM(CDM):
+class ORCDF_prism_cd(CDM):
     def __init__(
         self,
         knowledge_n,
@@ -1479,7 +1479,7 @@ class ORCDF_SEM(CDM):
         self.best_model = best_model
         self.flip_ratio = flip_ratio
         self.item_base_mode = item_base_mode
-        self.net = ORCDFSemNet(
+        self.net = ORCDFPrismCDNet(
             knowledge_n=knowledge_n,
             exer_n=exer_n,
             student_n=student_n,
@@ -1662,8 +1662,8 @@ class ORCDF_SEM(CDM):
     def save(self, filepath):
         os.makedirs(os.path.dirname(filepath), exist_ok=True)
         torch.save(self.net.state_dict(), filepath)
-        print(f"[INFO] ORCDF_SEM model saved to {filepath}")
+        print(f"[INFO] ORCDF_prism_cd model saved to {filepath}")
 
     def load(self, filepath):
         self.net.load_state_dict(torch.load(filepath, map_location="cpu"))
-        print(f"[INFO] ORCDF_SEM model loaded from {filepath}")
+        print(f"[INFO] ORCDF_prism_cd model loaded from {filepath}")

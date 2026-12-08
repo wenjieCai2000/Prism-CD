@@ -30,18 +30,20 @@ python -m pip install -r requirements.txt
 基模型：
 
 ```bash
-python run.py -ds SHNUV3 -mn def -e 100 -g cpu
+python run.py -ds SHNUV3 -mn ncd -e 100 -g cpu
 python run.py -ds NIPs2020 -mn mirt -e 100 -g cpu
 python run.py -ds XES3G5M -mn kancd -e 100 -g cuda
 ```
 
-语义增强与双侧对齐：
+PriSM-CD 增强版（以 NCD 为例，普通版用 `ncd`，增强版用 `ncd_prism_cd`）：
 
 ```bash
-python run.py -ds SHNUV3 -mn kancd_edu_sem -e 100 -g cuda --use-student-kcd-align true --use-item-kcd-align true --student-kcd-align-local true --item-kcd-align-local true --student-kcd-align-lambda 0.02 --item-kcd-align-lambda 0.01
+python run.py -ds SHNUV3 -mn ncd_prism_cd -e 100 -g cuda --use-student-kcd-align true --use-item-kcd-align true --student-kcd-align-local true --item-kcd-align-local true --student-kcd-align-lambda 0.02 --item-kcd-align-lambda 0.01
 ```
 
 `-ds` 可选 `SHNUV3`、`NIPs2020`、`XES3G5M`。`-g cpu` 使用 CPU，`-g cuda` 使用 GPU，GPU 运行需安装匹配的 CUDA 版 PyTorch。
+
+运行 PriSM-CD 时需保留命令中的对齐开关。
 
 更多模型与参数见 [代码运行说明](code/README.md)，或执行：
 

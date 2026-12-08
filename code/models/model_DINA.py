@@ -21,7 +21,7 @@ class DINA(CDM):
 
     This file is intentionally named model_DINA.py so it can be imported as:
         from model_DINA import DINA as EduDINA
-    and avoid conflicting with your existing modelV2.DINA.
+    and avoid conflicting with your existing model_KCD.DINA.
     """
 
     def __init__(
