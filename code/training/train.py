@@ -149,7 +149,7 @@ if __name__ == "__main__":
     argparser.add_argument("-g", "--gpu", type=str, default="cuda")
     argparser.add_argument("-i", "--index", default=0, type=int)
     argparser.add_argument("-mn", "--model-name", default="mirt", type=str)
-    argparser.add_argument("-ds", "--dataset", default="NIPs2020", type=str)
+    argparser.add_argument("-ds", "--dataset", default="NIPs2020", choices=["SHNUV3", "NIPs2020", "XES3G5M"], type=str)
     argparser.add_argument("--student-sem-file", default="student_semantics.jsonl", type=str)
     argparser.add_argument("--question-sem-file", default="question_semantics.jsonl", type=str)
     argparser.add_argument(

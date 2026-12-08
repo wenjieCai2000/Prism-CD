@@ -17,3 +17,14 @@ build/
 .vscode/settings.json
 *.swp
 *.swo
+/.venv/
+/chapters/
+/figures/
+/references/
+/examples/
+/.claude/
+*.tex
+*.bib
+*.docx
+*.ppt
+*.pptx

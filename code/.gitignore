@@ -12,5 +12,8 @@ __pycache__/
 /model/
 /results/
 /runs/
-/experiments/schedulers/*/
 /validation/
+/outputs/
+*.npy
+*metrics.json
+*summary.json
